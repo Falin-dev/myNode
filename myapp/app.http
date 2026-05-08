@@ -1,0 +1,25 @@
+### API 1 - Get all players
+GET http://localhost:3000/players/
+
+### API 2 - Get specific player
+GET http://localhost:3000/players/1/
+
+### API 3 - Update player
+PUT http://localhost:3000/players/1/
+Content-Type: application/json
+
+{
+  "playerName": "Raju"
+}
+
+### API 4 - Get match details
+GET http://localhost:3000/matches/1/
+
+### API 5 - Get all matches of a player
+GET http://localhost:3000/players/1/matches
+
+### API 6 - Get all players of a match
+GET http://localhost:3000/matches/1/players
+
+### API 7 - Get player scores
+GET http://localhost:3000/players/1/playerScores
